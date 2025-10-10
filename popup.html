@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aria - AI Accessibility Assistant</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="popup-container">
+        <header class="popup-header">
+            <div class="header-content">
+                <span class="logo">🔍</span>
+                <div class="header-text">
+                    <h1>Aria</h1>
+                    <p>AI Accessibility Assistant</p>
+                </div>
+            </div>
+            <div class="status-indicator" id="status-indicator">
+                <span class="status-dot" id="status-dot"></span>
+                <span class="status-text" id="status-text">Checking...</span>
+            </div>
+        </header>
+
+        <main class="popup-main">
+            <section class="quick-actions">
+                <h2>Quick Actions</h2>
+                <div class="action-grid">
+                    <button class="action-btn" id="toggle-panel">
+                        <span class="action-icon">🎛️</span>
+                        <span class="action-text">Toggle Panel</span>
+                        <span class="action-shortcut">Alt+A</span>
+                    </button>
+                    
+                    <button class="action-btn" id="describe-images">
+                        <span class="action-icon">📷</span>
+                        <span class="action-text">Describe Images</span>
+                        <span class="action-shortcut">Alt+I</span>
+                    </button>
+                    
+                    <button class="action-btn" id="summarize-page">
+                        <span class="action-icon">📄</span>
+                        <span class="action-text">Summarize Page</span>
+                        <span class="action-shortcut">Alt+U</span>
+                    </button>
+                    
+                    <button class="action-btn" id="simplify-text">
+                        <span class="action-icon">✏️</span>
+                        <span class="action-text">Simplify Selection</span>
+                        <span class="action-shortcut">Alt+S</span>
+                    </button>
+                </div>
+            </section>
+
+            <section class="ai-status">
+                <h2>AI Capabilities</h2>
+                <div class="capability-list">
+                    <div class="capability-item">
+                        <span class="capability-dot" id="prompt-api-status"></span>
+                        <span class="capability-name">Image Description</span>
+                        <span class="capability-badge" id="prompt-api-badge">Checking</span>
+                    </div>
+                    
+                    <div class="capability-item">
+                        <span class="capability-dot" id="summarizer-api-status"></span>
+                        <span class="capability-name">Text Summarization</span>
+                        <span class="capability-badge" id="summarizer-api-badge">Checking</span>
+                    </div>
+                    
+                    <div class="capability-item">
+                        <span class="capability-dot" id="rewriter-api-status"></span>
+                        <span class="capability-name">Text Simplification</span>
+                        <span class="capability-badge" id="rewriter-api-badge">Checking</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="settings-preview">
+                <h2>Settings</h2>
+                <div class="setting-item">
+                    <label class="setting-label">
+                        <input type="checkbox" id="auto-describe" class="setting-checkbox">
+                        <span class="setting-text">Auto-describe images</span>
+                    </label>
+                </div>
+                
+                <div class="setting-item">
+                    <label class="setting-label">
+                        <input type="checkbox" id="voice-enabled" class="setting-checkbox">
+                        <span class="setting-text">Voice narration</span>
+                    </label>
+                </div>
+                
+                <div class="setting-item">
+                    <label class="setting-label">
+                        <input type="checkbox" id="high-contrast" class="setting-checkbox">
+                        <span class="setting-text">High contrast mode</span>
+                    </label>
+                </div>
+            </section>
+        </main>
+
+        <footer class="popup-footer">
+            <div class="footer-links">
+                <button class="footer-link" id="open-options">⚙️ Settings</button>
+                <button class="footer-link" id="view-help">❓ Help</button>
+                <button class="footer-link" id="report-issue">🐛 Report Issue</button>
+            </div>
+            <div class="footer-info">
+                <p>Version 1.0.0 | Made with ❤️ for accessibility</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

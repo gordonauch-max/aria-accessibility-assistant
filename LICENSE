@@ -1,0 +1,57 @@
+MIT License
+
+Copyright (c) 2025 Aria Development Team
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## Additional Terms for Chrome Built-in AI Challenge 2025
+
+This software is submitted to the Google Chrome Built-in AI Challenge 2025.
+By using this software, you acknowledge that:
+
+1. This extension uses Chrome's built-in AI APIs which may have their own
+   terms of service and usage requirements.
+
+2. The AI capabilities depend on Chrome's built-in models and may not be
+   available on all devices or Chrome versions.
+
+3. This software is provided for educational and accessibility purposes.
+
+4. The authors encourage the use of this software to improve web accessibility
+   and welcome contributions from the community.
+
+## Accessibility Statement
+
+This software is designed with accessibility as a core principle. We are
+committed to ensuring that our extension is usable by people with disabilities
+and follows Web Content Accessibility Guidelines (WCAG) 2.1 AA standards.
+
+If you encounter any accessibility barriers while using this extension,
+please report them through our GitHub issues page so we can address them
+promptly.
+
+## Privacy Notice
+
+This extension processes data locally using Chrome's built-in AI models.
+No personal data is transmitted to external servers. All AI processing
+happens on your device to ensure privacy and security.
+
+For more information about data handling, please see our README.md file.

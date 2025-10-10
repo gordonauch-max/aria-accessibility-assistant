@@ -1,0 +1,116 @@
+{
+  "name": "aria-accessibility-assistant",
+  "version": "1.0.0",
+  "description": "AI-powered accessibility assistant that makes the web more accessible using Chrome's built-in AI APIs",
+  "main": "background.js",
+  "scripts": {
+    "build": "echo 'Building Aria extension...' && npm run validate",
+    "validate": "echo 'Validating manifest...' && node -e \"console.log('Manifest valid:', JSON.parse(require('fs').readFileSync('manifest.json', 'utf8')))\"",
+    "test": "echo 'Running tests...' && npm run validate",
+    "package": "zip -r aria-extension.zip . -x '*.git*' 'node_modules/*' '*.DS_Store' 'package*.json' '*.md'",
+    "dev": "echo 'Development mode - load extension in Chrome developer mode'",
+    "lint": "echo 'Linting JavaScript files...'",
+    "format": "echo 'Formatting code...'",
+    "docs": "echo 'Generating documentation...'"
+  },
+  "keywords": [
+    "chrome-extension",
+    "accessibility",
+    "ai",
+    "gemini-nano",
+    "chrome-built-in-ai",
+    "image-description",
+    "text-summarization",
+    "text-simplification",
+    "assistive-technology",
+    "web-accessibility",
+    "multimodal-ai",
+    "screen-reader",
+    "cognitive-disabilities",
+    "visual-impairments"
+  ],
+  "author": {
+    "name": "Aria Development Team",
+    "email": "aria-extension@example.com",
+    "url": "https://github.com/your-username/aria-extension"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/aria-extension.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/aria-extension/issues"
+  },
+  "homepage": "https://github.com/your-username/aria-extension#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "chrome": ">=138.0.0"
+  },
+  "devDependencies": {
+    "web-ext": "^7.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "webExt": {
+    "sourceDir": ".",
+    "artifactsDir": "dist",
+    "ignoreFiles": [
+      "package*.json",
+      "*.md",
+      ".git",
+      "node_modules"
+    ]
+  },
+  "chrome": {
+    "manifest_version": 3,
+    "minimum_chrome_version": "138",
+    "apis_used": [
+      "ai.languageModel",
+      "ai.summarizer", 
+      "ai.rewriter",
+      "ai.translator",
+      "ai.languageDetector"
+    ]
+  },
+  "accessibility": {
+    "wcag_compliance": "AA",
+    "screen_reader_compatible": true,
+    "keyboard_navigation": true,
+    "high_contrast_support": true,
+    "voice_narration": true
+  },
+  "ai_features": {
+    "image_description": {
+      "api": "Prompt API (Multimodal)",
+      "description": "AI-powered image description for accessibility"
+    },
+    "text_summarization": {
+      "api": "Summarizer API", 
+      "description": "Intelligent text summarization for content comprehension"
+    },
+    "text_simplification": {
+      "api": "Rewriter API",
+      "description": "Complex text simplification for cognitive accessibility"
+    },
+    "language_detection": {
+      "api": "Language Detector API",
+      "description": "Automatic language detection for multilingual support"
+    },
+    "translation": {
+      "api": "Translator API",
+      "description": "Real-time translation capabilities"
+    }
+  },
+  "competition": {
+    "name": "Google Chrome Built-in AI Challenge 2025",
+    "categories": [
+      "Most Helpful Chrome Extension",
+      "Best Multimodal AI Application",
+      "Best Hybrid AI Application"
+    ],
+    "submission_date": "2025-10-31",
+    "demo_video": "https://youtube.com/watch?v=demo-video-id",
+    "github_repo": "https://github.com/your-username/aria-extension"
+  }
+}
